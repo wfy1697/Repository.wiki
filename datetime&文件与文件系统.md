@@ -962,3 +962,7 @@ print(longest_word(path))
 # ['XiaoWang']
 
 ```
+## 3.总结
+终于学完了，完结撒花(*^▽^*)
+<br>
+从一个坑跳入另一个坑，pandas我来啦
