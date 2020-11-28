@@ -1,6 +1,10 @@
 # 第4章 变形
 
+<img src="https://imgconvert.csdnimg.cn/aHR0cHM6Ly9tbWJpei5xcGljLmNuL21tYml6X3BuZy92STluWWU5NGZzSEh2aWE5cll3NjFuSFVKV1hscFZET2JJT0hhOGs0R1hDQ2dMR3prbzcxQ0FmaHJyb3RSbjF4OTlaN2lhRUtuUk9KdXpBYzVEYmowRXRBLzY0MA?x-oss-process=image/format,png">
+<br>
+向红花同学学习，∠(°ゝ°)（抽象的敬礼表情...）
 
+---
 ```python
 import numpy as np
 import pandas as pd
