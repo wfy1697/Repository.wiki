@@ -10,9 +10,6 @@ df.head()
 
 
 
-
-<div>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -110,18 +107,6 @@ df_append
 
 
 
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -164,20 +149,6 @@ s = pd.Series({'Gender':'F','Height':188},name='new_row')
 df_append.append(s)
 # s
 ```
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -229,20 +200,6 @@ df_append.append(s)
 df_temp = pd.DataFrame({'Gender':['F','M'],'Height':[188,176]},index=['new_1','new_2'])
 df_append.append(df_temp)
 ```
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -302,18 +259,6 @@ df_append.assign(Letter=s)
 
 
 
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -364,18 +309,6 @@ df_append.assign(col1=lambda x:x['Gender']*2,
 ```
 
 
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -461,17 +394,6 @@ df_combine_1.combine(df_combine_2,lambda x,y:print(x,y))
 
 
 
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
 </style>
 
 <table border="1" class="dataframe">
@@ -524,18 +446,6 @@ df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y)
 
 
 
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -569,20 +479,6 @@ df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y)
 df2 = pd.DataFrame({'B': [8, 7], 'C': [6, 5]},index=[1,2])
 df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y)
 ```
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -626,20 +522,6 @@ df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y)
 df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y,overwrite=False) 
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -681,20 +563,6 @@ df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y,overwrite=False)
 ```python
 df1.combine(df2,lambda x,y:x if x.mean()>y.mean() else y,fill_value=-1)
 ```
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -742,20 +610,6 @@ df2 = pd.DataFrame({'A': [1, 1], 'B': [3, 3]})
 df1.combine_first(df2)
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -788,20 +642,6 @@ df1 = pd.DataFrame({'A': [None, 0], 'B': [4, None]})
 df2 = pd.DataFrame({'B': [3, 3], 'C': [1, 1]}, index=[1, 2])
 df1.combine_first(df2)
 ```
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -862,20 +702,6 @@ df1.update(df2)
 df1
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -917,20 +743,6 @@ df2 = pd.DataFrame({'B': ['d', 'e']}, index=[1,2])
 df1.update(df2)
 df1
 ```
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -974,19 +786,7 @@ df1.update(df2)
 df1
 ```
 
-
-
-
 <div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1051,16 +851,8 @@ pd.concat([df1,df2])
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1108,16 +900,8 @@ pd.concat([df1,df2],axis=1)
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1175,16 +959,8 @@ pd.concat([df3,df1],join='inner')
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1225,18 +1001,6 @@ pd.concat([df3,df1],join='outer',sort=True) #sort设置列排序，默认为Fals
 ```
 
 
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1302,16 +1066,8 @@ pd.concat([df1,s],axis=1)
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1397,18 +1153,6 @@ pd.merge(left, right, on='key1')
 
 
 
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -1490,16 +1234,6 @@ pd.merge(left, right, on=['key1','key2'])
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1560,16 +1294,8 @@ pd.merge(left, right, how='outer', on=['key1','key2'])
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1654,18 +1380,6 @@ pd.merge(left, right, how='left', on=['key1', 'key2'])
 
 
 
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-
-    
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -1741,16 +1455,8 @@ pd.merge(left, right, how='right', on=['key1', 'key2'])
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1820,16 +1526,8 @@ pd.merge(left, right, on='B', how='outer')
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1902,16 +1600,8 @@ pd.merge(left, right, on='B', how='outer',validate='one_to_one')
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1966,16 +1656,8 @@ pd.merge(df1, df2, on='col1', how='outer', indicator=True) #indicator='indicator
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -2041,16 +1723,8 @@ left.join(right)
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -2109,16 +1783,8 @@ left.join(right, on='key')
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -2190,16 +1856,8 @@ left.join(right, on=['key1','key2'])
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-    
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
