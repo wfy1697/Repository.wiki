@@ -152,15 +152,8 @@ s.str.split('_',expand=True)
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -227,15 +220,8 @@ s.str.split('_',expand=True,n=1)
 ```
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
 
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -652,10 +638,6 @@ pd.Series(['10-87', '10-88', '10-89'],dtype="string").str.extract(r'([\d]{2})-([
 
 
 
-
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -741,10 +723,6 @@ pd.Series(['10-87', '10-88', '-89'],dtype="string").str.extract(r'(?P<name_1>[\d
 
 
 
-
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -784,10 +762,6 @@ pd.Series(['10-87', '10-88', '10-'],dtype="string").str.extract(r'(?P<name_1>[\d
 
 
 
-
-
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -850,10 +824,6 @@ s.str.extract(r'([\w])')
 
 
 
-
-
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -907,8 +877,6 @@ s.index.str.extract(r'([\w])')
 
 
 
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -958,8 +926,6 @@ s.index.str.extract(r'([\w])([\d])')
 
 
 
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1014,8 +980,6 @@ s.str.extract(two_groups, expand=True)
 
 
 
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -1057,8 +1021,6 @@ s.str.extractall(two_groups)
 
 
 
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
@@ -1118,8 +1080,6 @@ s.str.extractall(two_groups)
 
 
 
-</style>
-
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -1174,8 +1134,6 @@ s.str.extractall(two_groups).xs(1,level='match')
 
 
 
-
-</style>
 
 <table border="1" class="dataframe">
   <thead>
